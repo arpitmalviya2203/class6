@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.parent{
+    height: 80vh;
+    width:80vw;
+    background-color: green;
+    margin: 0 auto;
+    display:flex;
+    /* this is for align item in x direction(horizontal) i.e main axis */
+    justify-content: center;
+
+    align-items:center;
+
+    /* give the gap b/w and column of items */
+    gap:8px;
+
+    /* managing the gap b/w the two rows and what ever gap you set that gap will apply */
+    align-content: center;
+
+    /* if items reach the width  of parent that time item start from the new line */
+    flex-wrap:wrap;
+
+}
+.child{
+    height:15%;
+    width:15%;
+    background-color: blueviolet;
+    border: 3px solid black;
+
+}
